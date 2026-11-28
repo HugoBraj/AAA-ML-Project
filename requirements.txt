@@ -1,0 +1,11 @@
+# Environnement local (déjà installé sur Colab). Installation :
+#   python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+# Complété au fil des étapes, quand une nouvelle bibliothèque devient nécessaire.
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+
+# Pour exécuter le notebook en local (Jupyter / VS Code et en ligne de commande)
+ipykernel
+nbconvert
