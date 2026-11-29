@@ -33,3 +33,11 @@ jupyter lab notebooks/cardio_project.ipynb
 # ou l'exécuter entièrement sans l'ouvrir
 jupyter nbconvert --to notebook --execute --inplace notebooks/cardio_project.ipynb
 ```
+
+## Utilisation IA
+
+Nous avons utilisé l'assistant [Claude Code](https://claude.com/claude-code) :
+
+- Explication de notions et de l'API scikit-learn (pipelines, validation croisée imbriquée…).
+
+- Reformulation et correction orthographique des analyses.
