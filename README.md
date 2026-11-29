@@ -3,6 +3,7 @@
 Projet du cours *Apprentissage Automatique* (IMT Atlantique, 3A) : classification de la présence d'une maladie cardiovasculaire à partir du dataset [Cardiovascular Disease](https://www.kaggle.com/datasets/sulianova/cardiovascular-disease-dataset) de Kaggle.
 
 - `notebooks/cardio_project.ipynb` : le notebook du projet
+- `notebooks/what_did_not_work.ipynb` : les essais abandonnés, avec la raison de l'abandon
 - `data/cardio_train.csv` : le CSV original de Kaggle, non modifié
 
 ## Lancer le notebook sur Colab
