@@ -8,6 +8,7 @@ seaborn>=0.13
 scikit-learn>=1.5
 xgboost>=2.0
 lightgbm>=4.0
+optuna>=3.0
 
 # Pour exécuter le notebook en local (Jupyter / VS Code et en ligne de commande)
 ipykernel
